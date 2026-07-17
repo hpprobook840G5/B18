@@ -1,0 +1,53 @@
+body{
+    background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url(a836866d5f45a675a43f70439b55acad.jpg);
+    background-repeat: no-repeat;background-position: center;background-attachment: fixed;
+    background-color: aqua;
+}
+.container{
+    display:grid;grid-template-columns: 500px 500px;
+    border-radius: 15px;gap:20px;font-size: larger;font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;padding:15px;animation: ani 5s linear  infinite;justify-content: center;
+    align-content: center;position: relative;bottom:30px;
+}
+@keyframes ani{
+    0%{transform:scale(1)}
+    50%{transform: scale(1.05)}
+    100%{transform:scale(1)}
+}
+ .container .grid1,
+ .container .grid2,
+ .container .grid3,
+ .container .grid4
+ .container .grid5{
+    font-size: 100px;font-weight: bolder;
+
+
+ }
+ .container .grid5{
+    grid-column: 1/3;width:fit-content
+ }
+
+ button{
+    width:400px;height:100px;border-radius: 20px;color:aqua;background-color: black;
+    font-size: 40px;
+    
+ }
+ button:hover{
+    color:black;background-color: aqua;
+ }
+
+ h2{
+    color:aqua;font-size: 40px;font-weight: bold;position: relative;bottom:20px;
+    background-color: black;border-radius: 20px;width: fit-content;height:fit-content;
+    padding:10px;
+ }
+ .container .grid3{
+    position: relative;bottom:20px;
+ }
+  .container .grid4{
+    position: relative;top:24.5px;
+ }
+
+ .container .grid5{
+    position: relative;left:220px;
+ }
